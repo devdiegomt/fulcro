@@ -31,7 +31,7 @@ export const contacto = {
 export const qlarity = {
   // URL del panel (la de Vercel). Vacía: los botones de «Probar» llevan a
   // WhatsApp en lugar de al registro.
-  app: 'https://qlarity.vercel.app',
+  app: 'https://qlarityapp.vercel.app',
   planes: [
     {
       nombre: 'Estudio',
