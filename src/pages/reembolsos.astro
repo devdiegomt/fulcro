@@ -3,13 +3,14 @@ import Legal from '../layouts/Legal.astro';
 import Titular from '../components/Titular.astro';
 import { contacto } from '../config';
 ---
-<Legal titulo="Cancelaciones y reembolsos" descripcion="Cómo cancelar una suscripción de Fulcro, el derecho de retracto y cuándo procede un reembolso." actualizado="20 de noviembre de 2026">
+<Legal titulo="Cancelaciones y reembolsos" descripcion="Cómo cancelar una suscripción de Fulcro, el derecho de retracto y cuándo procede un reembolso." actualizado="29 de noviembre de 2026">
   <p>Esta política aplica a los pagos hechos a <Titular />, que opera bajo la marca Fulcro.</p>
 
   <h2>Cancelar una suscripción</h2>
   <ul>
-    <li>Puedes cancelar Qlarity cuando quieras desde el panel o escribiendo a <a href={`mailto:${contacto.email}`}>{contacto.email}</a>. No hay permanencia ni multa.</li>
-    <li>La cancelación tiene efecto al final del mes ya pagado. Hasta esa fecha sigues usando el servicio y no se hacen más cobros.</li>
+    <li><strong>No hay cobros automáticos:</strong> cada mes pagas el siguiente desde el panel. Para cancelar basta con no pagarlo; no hay permanencia ni multa.</li>
+    <li>El mes ya pagado lo sigues usando completo.</li>
+    <li>Si quieres que borremos tu cuenta, escribe a <a href={`mailto:${contacto.email}`}>{contacto.email}</a>. Antes puedes descargar tus datos desde Configuración → Plan.</li>
     <li>Como la prueba gratuita no pide tarjeta, nunca se cobra nada sin que elijas un plan.</li>
   </ul>
 

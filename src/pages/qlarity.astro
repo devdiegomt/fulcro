@@ -29,8 +29,10 @@ const funciones = [
 const preguntas = [
   ['¿Tengo que instalar algo?', 'No. Funciona en el navegador del celular o del computador. Se puede agregar a la pantalla de inicio como una app.'],
   ['¿Necesito tarjeta para la prueba?', `No. Son ${qlarity.diasPrueba} días con todo lo de Estudio Pro, sin tarjeta. Al terminar eliges un plan; si no, tu cuenta queda en solo lectura y no pierdes nada.`],
-  ['¿Cómo pago?', 'Mensualmente, con tarjeta o PSE a través de ePayco. Cancelas cuando quieras: no hay permanencia.'],
-  ['¿Qué pasa con mis datos si me voy?', 'Son tuyos. Puedes exportarlos antes de cancelar. Los datos de tus clientes se tratan según la Ley 1581 de protección de datos.'],
+  ['¿Cómo pago?', 'Mes a mes, desde el panel (Configuración → Plan), con ePayco: tarjeta, PSE, Nequi o Daviplata. No hay cobro automático ni permanencia: si un mes no pagas, no se cobra nada.'],
+  ['¿Y si se me pasa la fecha?', 'Tienes 5 días de gracia con todo funcionando y un aviso en el panel. Después la cuenta queda en solo lectura —ves y descargas todo— hasta que pagues.'],
+  ['¿Qué pasa con mis datos si me voy?', 'Son tuyos: en Configuración → Plan los descargas en archivos de Excel (clientes, vehículos, turnos, pagos y servicios), también con la cuenta vencida. Los datos de tus clientes se tratan según la Ley 1581.'],
+  ['¿La facturación electrónica tiene costo aparte?', 'Qlarity la emite a través de Alegra, el proveedor autorizado por la DIAN. Necesitas tu propia cuenta de Alegra, que tiene su costo; Qlarity no cobra nada extra por conectarla.'],
   ['¿Sirve si tengo varias sedes?', 'Hoy cada sede es una cuenta. Si tienes varias, escríbeme y lo miramos.'],
 ];
 ---
@@ -122,7 +124,10 @@ const preguntas = [
               <h3>{p.nombre}</h3>
               <p class="ql-para">{p.para}</p>
               <p class="ql-precio">{pesos(p.precio)}<small> / mes</small></p>
-              <ul>{p.incluye.map((i) => <li>{i}</li>)}</ul>
+              <ul>
+                {p.incluye.map((i) => <li>{i}</li>)}
+                {p.pronto.map((i) => <li class="ql-pronto">Pronto: {i}</li>)}
+              </ul>
               <a class={p.destacado ? 'ql-boton' : 'ql-boton-borde'} href={probar} target={probarFuera ? '_blank' : undefined} rel={probarFuera ? 'noopener' : undefined}>
                 Empezar la prueba
               </a>
@@ -389,6 +394,17 @@ const preguntas = [
     border-left: 2px solid var(--q-laton);
     border-bottom: 2px solid var(--q-laton);
     transform: rotate(-45deg);
+  }
+  .ql-plan li.ql-pronto {
+    color: var(--q-suave);
+  }
+  .ql-plan li.ql-pronto::before {
+    border: 2px dashed var(--q-suave);
+    border-radius: 50%;
+    width: 11px;
+    height: 11px;
+    transform: none;
+    top: 0.4em;
   }
   .ql-fundador {
     margin-top: 22px;
