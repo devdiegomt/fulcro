@@ -37,31 +37,36 @@ export const qlarity = {
       nombre: 'Estudio',
       precio: 149000,
       para: 'Un lavadero o estudio de detailing con su equipo.',
+      // Cada línea es algo que Qlarity hace hoy con este plan. Lo que todavía
+      // no está va en `pronto`, no aquí.
       incluye: [
-        'Hasta 4 operarios y 4 bahías',
-        'Turnos sin límite',
+        'Hasta 4 operarios, 4 bahías y 30 servicios',
+        'Turnos y reservas web sin límite',
         'Página de reservas con tu enlace',
         'Tablero, agenda, clientes y caja',
         'Fotos de recepción y reclamos',
         'Sellos, tiquetera y encuestas',
         'Reportes',
+        'Descarga de tus datos en Excel',
       ],
+      pronto: [] as string[],
     },
     {
       nombre: 'Estudio Pro',
       precio: 249000,
-      para: 'Cuando creces o necesitas facturar y escribir por WhatsApp.',
+      para: 'Cuando creces o necesitas facturación electrónica.',
       destacado: true,
       incluye: [
         'Todo lo de Estudio',
         'Operarios, bahías y servicios sin límite',
-        'Facturación electrónica',
-        'Mensajes por WhatsApp',
+        'Facturación electrónica (con tu cuenta de Alegra)',
       ],
+      pronto: ['Bot de WhatsApp, sin costo extra'],
     },
   ],
   diasPrueba: 14,
-  descuentoFundador: '30% el primer año para los primeros lavaderos',
+  // Lo aplica Qlarity solo al registrarse (FUNDADORES_CUPOS en el backend).
+  descuentoFundador: '30% el primer año para los primeros 20 lavaderos que se registren',
 };
 
 export const margen = {
