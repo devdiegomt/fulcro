@@ -3,37 +3,38 @@ import Legal from '../layouts/Legal.astro';
 import Titular from '../components/Titular.astro';
 import { contacto } from '../config';
 ---
-<Legal titulo="Cancelaciones y reembolsos" descripcion="Cómo cancelar una suscripción de Fulcro, el derecho de retracto y cuándo procede un reembolso." actualizado="29 de noviembre de 2026">
+<Legal titulo="Cancelaciones y reembolsos" descripcion="Cómo cancelar una suscripción de Fulcro, el derecho de retracto y cuándo procede un reembolso." actualizado="22 de diciembre de 2026">
   <p>Esta política aplica a los pagos hechos a <Titular />, que opera bajo la marca Fulcro.</p>
 
   <h2>Cancelar una suscripción</h2>
   <ul>
-    <li><strong>No hay cobros automáticos:</strong> cada mes pagas el siguiente desde el panel. Para cancelar basta con no pagarlo; no hay permanencia ni multa.</li>
+    <li><strong>Si pagas mes a mes:</strong> para cancelar basta con no pagar el siguiente. No hay permanencia ni multa.</li>
+    <li><strong>Si guardaste una tarjeta y autorizaste el cobro automático:</strong> quítala antes del próximo cobro. Mientras siga guardada, la mensualidad se cobra sola.</li>
     <li>El mes ya pagado lo sigues usando completo.</li>
     <li>Si quieres que borremos tu cuenta, escribe a <a href={`mailto:${contacto.email}`}>{contacto.email}</a>. Antes puedes descargar tus datos desde Configuración → Plan.</li>
-    <li>Como la prueba gratuita no pide tarjeta, nunca se cobra nada sin que elijas un plan.</li>
+    <li>La prueba gratuita no pide tarjeta. Si guardas una durante la prueba y no eliges un plan, al terminar se cobra Estudio Pro.</li>
   </ul>
 
   <h2>Derecho de retracto (5 días hábiles)</h2>
   <p>
     Si contrataste por internet, puedes retractarte dentro de los 5 días hábiles siguientes al pago (artículo 47 de la
     Ley 1480 de 2011). Escríbenos a <a href={`mailto:${contacto.email}`}>{contacto.email}</a> con el correo de tu cuenta
-    y la fecha del pago, y te devolvemos el valor completo. No aplica a servicios a la medida que ya empezaron a
-    prestarse con tu acuerdo.
+    y la fecha del pago, y te devolvemos el valor completo. La única excepción son los proyectos a la medida que ya
+    empezaron con tu acuerdo.
   </p>
 
   <h2>Cuándo hay reembolso</h2>
   <ul>
     <li><strong>Retracto</strong> dentro del plazo: reembolso total.</li>
     <li><strong>Cobro duplicado o equivocado</strong>: reembolso total de lo cobrado de más.</li>
-    <li><strong>Falla del servicio atribuible a Fulcro</strong> que te impida usarlo por más de 3 días seguidos: reembolso proporcional a los días sin servicio.</li>
-    <li>Fuera de esos casos, el mes en curso no se reembolsa: la cancelación evita los cobros siguientes.</li>
+    <li><strong>Falla del servicio atribuible a Fulcro</strong> que te impida usarlo por más de 3 días seguidos: reembolso proporcional a todos los días sin servicio, contados desde el primero.</li>
+    <li>Fuera de esos casos, el mes en curso no se reembolsa.</li>
   </ul>
 
   <h2>Cómo y cuándo se devuelve</h2>
   <p>
-    El reembolso se hace por el mismo medio de pago, a través de ePayco, dentro de los 30 días calendario siguientes a
-    la aprobación. El tiempo en que lo veas reflejado depende de tu banco o emisor de la tarjeta.
+    El reembolso se hace dentro de los 15 días calendario siguientes a tu solicitud, por el medio que prefieras: el
+    mismo con el que pagaste u otro que nos indiques. El tiempo en que lo veas reflejado depende de tu banco o emisor de la tarjeta.
   </p>
 
   <h2>Reversión del pago</h2>
