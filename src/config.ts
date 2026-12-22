@@ -66,7 +66,7 @@ export const qlarity = {
   ],
   diasPrueba: 14,
   // Lo aplica Qlarity solo al registrarse (FUNDADORES_CUPOS en el backend).
-  descuentoFundador: '30% el primer año para los primeros 20 lavaderos que se registren',
+  descuentoFundador: '30% durante 12 meses desde el registro, para los primeros 20 lavaderos que se registren',
 };
 
 export const margen = {
@@ -92,7 +92,7 @@ export const aprende = {
   youtube: '',
 };
 
-/** Desarrollo a la medida. Precios de partida en pesos: revísalos. */
+/** Desarrollo a la medida. Precios de partida en pesos, con impuestos. */
 export const servicios = [
   {
     nombre: 'Tu negocio en internet',
@@ -101,7 +101,7 @@ export const servicios = [
     nota: 'Pago único · 2 a 3 semanas',
     incluye: [
       'Página de 1 a 5 secciones, hecha para el celular',
-      'Dominio y hosting configurados',
+      'Dominio y hosting configurados (su costo va aparte, en la propuesta)',
       'Botón de WhatsApp y formulario',
       'Perfil de Google y SEO básico',
     ],
@@ -128,7 +128,7 @@ export const servicios = [
       'Diagnóstico y diseño antes de escribir código',
       'Usuarios, permisos y varias sedes',
       'Pagos e integraciones',
-      'Puesto en producción, con soporte',
+      'Puesto en producción, con 30 días de correcciones',
     ],
   },
 ];
