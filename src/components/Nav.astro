@@ -2,7 +2,12 @@
 import Logo from './Logo.astro';
 import { waLink } from '../config';
 
-const ruta = Astro.url.pathname.replace(/\/$/, '') || '/';
+interface Props {
+  /** Ruta pública de la página actual, sin «.html»: la calcula Base.astro. */
+  ruta: string;
+}
+
+const { ruta } = Astro.props;
 const enlaces = [
   { href: '/qlarity', texto: 'Qlarity' },
   { href: '/margen', texto: 'Margen' },
@@ -33,7 +38,7 @@ const enlaces = [
         {enlaces.map((e) => (
           <a href={e.href} aria-current={ruta === e.href ? 'page' : undefined}>{e.texto}</a>
         ))}
-        <a href="/contacto">Contacto</a>
+        <a href="/contacto" aria-current={ruta === '/contacto' ? 'page' : undefined}>Contacto</a>
         <a class="boton boton-tinta" href={waLink('Hola, vengo de la página de Fulcro')} target="_blank" rel="noopener">
           Escríbeme por WhatsApp
         </a>
