@@ -14,7 +14,10 @@ interface Props {
 }
 
 const { titulo, descripcion = sitio.descripcion, imagen = '/og/fulcro.png', datos } = Astro.props;
-const canonica = new URL(Astro.url.pathname.replace(/\/$/, '') || '/', Astro.site);
+// Con build.format 'file', al compilar la ruta llega como «/qlarity.html» o
+// «/index.html». La dirección pública, la del sitemap, va sin eso.
+const ruta = Astro.url.pathname.replace(/(\/index)?(\.html)?\/?$/, '') || '/';
+const canonica = new URL(ruta, Astro.site);
 const tituloCompleto = titulo === sitio.nombre ? `${sitio.nombre} — ${sitio.lema}` : `${titulo} · ${sitio.nombre}`;
 const urlImagen = new URL(imagen, Astro.site).href;
 
@@ -52,7 +55,7 @@ const organizacion = {
   </head>
   <body>
     <a class="saltar" href="#contenido">Saltar al contenido</a>
-    <Nav />
+    <Nav ruta={ruta} />
     <main id="contenido">
       <slot />
     </main>
