@@ -1,7 +1,7 @@
 ---
 import Legal from '../layouts/Legal.astro';
 import Titular from '../components/Titular.astro';
-import { contacto, qlarity, margen, pesos } from '../config';
+import { contacto, qlarity, margen } from '../config';
 ---
 <Legal titulo="Términos y condiciones" descripcion="Términos y condiciones de uso de Fulcro, Qlarity, Margen y los servicios de desarrollo." actualizado="22 de diciembre de 2026">
   <h2>1. Quiénes somos</h2>
@@ -19,11 +19,11 @@ import { contacto, qlarity, margen, pesos } from '../config';
   </p>
 
   <h2>3. Qlarity</h2>
-  <p><strong>Prueba gratuita.</strong> Al registrarte tienes {qlarity.diasPrueba} días de prueba con todas las funciones, sin tarjeta. Hay una prueba por número de celular: otra cuenta con el mismo número empieza sin prueba y sin precio fundador. Al terminar, si no eliges un plan ni guardaste una tarjeta, la cuenta queda en solo lectura: puedes consultar y descargar tus datos, pero no registrar nuevos movimientos.</p>
+  <p><strong>Prueba gratuita.</strong> Al registrarte tienes {qlarity.diasPrueba} días de prueba con todas las funciones, sin tarjeta. Hay una prueba por número de celular: otra cuenta con el mismo número empieza sin prueba y sin precio fundador. Al terminar, si no eliges un plan, la cuenta queda en solo lectura: puedes consultar y descargar tus datos, pero no registrar nuevos movimientos.</p>
   <p><strong>Planes y precios.</strong> Los planes, lo que incluye cada uno y su precio mensual están publicados en <a href="/qlarity#planes">la página de Qlarity</a>, en pesos colombianos. Los precios publicados incluyen impuestos.</p>
   <p><strong>Precio fundador.</strong> Los primeros 20 lavaderos que se registren tienen 30% de descuento en cualquiera de los planes durante 12 meses, contados desde el registro.</p>
   <p><strong>Pago.</strong> Cada mes se paga por adelantado desde el panel (Configuración → Plan), a través de ePayco, con los medios que esa pasarela ofrezca (tarjeta, PSE, Nequi, Daviplata u otros). Cada pago cubre un mes, que empieza el día siguiente al último pagado (o al final de la prueba, si pagas durante ella). Si pagas con la cuenta ya vencida, el mes empieza el día del pago.</p>
-  <p><strong>Cobro automático opcional.</strong> El pago es manual, salvo que el administrador de la cuenta guarde una tarjeta y autorice el cobro automático; en ese caso, la mensualidad se cobra sola cada mes hasta que quite la tarjeta. <strong>Si guardas la tarjeta durante la prueba y no eliges un plan, al terminar se cobra Estudio Pro</strong> ({pesos(qlarity.planes[1].precio)} al mes, menos el descuento fundador si lo tienes).</p>
+  <p><strong>Cobro automático opcional.</strong> El pago es manual, salvo que el administrador de la cuenta guarde una tarjeta y autorice el cobro automático; en ese caso, la mensualidad se cobra sola cada mes hasta que quite la tarjeta. Al guardarla eliges qué plan se cobra y ves el precio y la fecha del primer cobro. Si la guardas durante la prueba, el primer cobro se hace al terminar. <strong>Sin un plan elegido no se cobra nada.</strong></p>
   <p><strong>Datos de tu tarjeta.</strong> No recibimos ni guardamos el número completo ni el CVV. Si activas el cobro automático, guardamos la franquicia, los últimos dígitos, un identificador cifrado para hacer el cobro y los datos del titular.</p>
   <p><strong>Cancelación.</strong> No hay permanencia mínima. Para dejar de usar Qlarity basta con no pagar el mes siguiente y, si guardaste una tarjeta, quitarla antes del próximo cobro; el mes ya pagado lo sigues usando completo. Si además quieres que borremos tu cuenta y tus datos, escríbenos. Lo relativo a reembolsos está en <a href="/reembolsos">Cancelaciones y reembolsos</a>.</p>
   <p><strong>Vencimiento.</strong> Si al terminar el mes pagado no has pagado el siguiente, tienes 5 días de gracia con el panel funcionando y un aviso. Pasado ese plazo, la cuenta queda en solo lectura —puedes ver y descargar tus datos, pero no registrar cambios— hasta que pagues.</p>
